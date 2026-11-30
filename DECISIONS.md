@@ -597,3 +597,45 @@ when the owner decides the terms.
 the full-time wording (no "student"). The clips are the home page's three
 Learn loops, labelled as concept renders. `audit:copy` and
 `check:responsive` both cover `/build`.
+
+## Who's building it (2026-11-30)
+
+From the landing-page research in the vault (`06 Thoughts and Notes/reports/Robotics
+landing pages for Vinea`): the home page answered what and for whom, but not
+why now or who. The owner's calls on that report:
+
+- **Headline kept:** "The night shift, taught by your crew." Theseus (a
+  supermarket robot) calls its robot a "night shift robot"; not a reason to
+  change.
+- **Why now, two sentences after the hero** (`whynow.ts`). Taken from /build
+  without its "nobody has recordings" claim, which can't be checked. What
+  before why still holds for everything below it.
+- **A founder section with a real photo** (`who.ts`, after How it learns).
+  The photo is the owner's own, cropped and stripped of metadata
+  (`public/founder/krishaanth.webp`). The founder paragraph and chips moved
+  here from Where it stands. The hero carries a one-line byline with a small
+  crop of the same photo, linking to it. Nav gains "Founder". No farm story,
+  at the owner's request.
+- **Full-time, never a student.** The TU/e degree line and chip are gone from
+  the home page and the web deck.
+- **Antler: incoming founder in the March 2027 cohort.** This replaces "Antler's
+  residency in Amsterdam" (the city was never checked). It is still not
+  called backing. The year is on the page at the owner's request, so both
+  copy checks cut out exactly "March 2027"; any other digit still fails.
+- **/build stays unlisted.** Nothing on the home page links to it.
+- **HOIST has one description everywhere:** it lowers the plants. A mast
+  carries a head up to the crop wire and turns each plant's hook to let out
+  twine. "Rehangs" and "moves the hooks along the wire" are gone from the
+  home page, /build and the web deck, because the design and the render show
+  only the lowering. The ROI calculator keeps "Lowering and rehanging" as the
+  name of the grower's labour task.
+- **The ask names every reader.** Growers, engineers and investors in the
+  lead, plus a quiet "Robot lab or research partner? Write to me" mail link.
+  No data talk.
+- **Share image.** `src/app/opengraph-image.png` (and `twitter-image.png`),
+  made with ImageMagick from the aisle render and the hero words in Geist.
+  It shows the empty aisle only, so it carries no concept-render label.
+- English only, for now.
+- Not done: a real captioned clip in Where it stands (no real-arm clip
+  exists yet), and `public/vinea-deck.pdf` still has the old founder line
+  until `npm run export:deck` is run again.

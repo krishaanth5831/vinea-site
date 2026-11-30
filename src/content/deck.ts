@@ -260,7 +260,7 @@ export const deck: DeckContent = {
       kicker: "The platform",
       title: ["One base,", "many jobs"],
       body: [
-        "Every skill runs on SPINE, a base that rides the heating pipes, with a module on top for each job: BLUSH harvests, SHEAR deleafs, HOIST lowers and rehangs, RAVEN scouts. A new job means recording the crew and shipping a module, and the greenhouse stays as it is.",
+        "Every skill runs on SPINE, a base that rides the heating pipes, with a module on top for each job: BLUSH harvests, SHEAR deleafs, HOIST lowers the plants, RAVEN scouts. A new job means recording the crew and shipping a module, and the greenhouse stays as it is.",
         "Top: the base swaps SHEAR for BLUSH, in a scripted mock-up with stand-in arms. Bottom: SHEAR cuts an old leaf in a scripted training run in simulation.",
       ],
       figure: {
@@ -330,7 +330,7 @@ export const deck: DeckContent = {
       kicker: "Why me",
       title: ["Krishaanth", "Ramaraj"],
       body: [
-        "At Degla AI, a YC-backed drone startup, I built and tuned drones. I made the harvest simulation and I'm building the real robot myself, in Antler's residency in Amsterdam. I study Electrical Engineering at TU/e and now work on Vinea full time. I've asked tomato growers what labour costs them and why they haven't bought a robot yet, and built Vinea around their answers.",
+        "At Degla AI, a YC-backed drone startup, I built and tuned drones. I made the harvest simulation and I'm building the real robot myself. I work on Vinea full-time, and I'm an incoming founder in Antler's March 2027 cohort. I've asked tomato growers what labour costs them and why they haven't bought a robot yet, and built Vinea around their answers.",
       ],
       figure: {
         kind: "media",

@@ -24,9 +24,12 @@ export function Talk() {
                 <Button key={cta.href} cta={cta} />
               ))}
             </div>
+            <a href={talk.partners.href} className="link-line mt-8 text-[0.9375rem] text-muted">
+              {talk.partners.text}
+            </a>
             <a
               href={`mailto:${site.email}`}
-              className="link-line mt-8 font-mono text-[0.8125rem] tracking-[0.04em] text-muted"
+              className="link-line mt-5 font-mono text-[0.8125rem] tracking-[0.04em] text-muted"
             >
               {site.email}
             </a>

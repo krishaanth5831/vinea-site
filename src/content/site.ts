@@ -35,6 +35,7 @@ export const site: SiteContent = {
   nav: [
     { label: "What it is", href: "/#what" },
     { label: "How it learns", href: "/#how" },
+    { label: "Founder", href: "/#who" },
     { label: "Roadmap", href: "/#roadmap" },
     { label: "The deck", href: "/deck" },
     { label: "ROI calculator", href: "/roi" },

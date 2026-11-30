@@ -38,8 +38,8 @@ export const jobs: JobsContent = {
     {
       key: "lower",
       name: "HOIST",
-      job: "Lowers and rehangs",
-      body: "Moves the hooks along the crop wire so the plant keeps growing at working height. The job has to be done across the greenhouse every week.",
+      job: "Lowers the plants",
+      body: "A mast carries a head up to the crop wire. It turns each plant's hook to let out twine, so the plant comes down and keeps growing at working height. The job comes round across the greenhouse every week.",
       stage: "design",
       alt: "A concept render of the lowering module's head resting on the crop wire, among the winding hooks the plants hang from.",
     },

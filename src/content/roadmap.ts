@@ -63,7 +63,7 @@ export const roadmap: RoadmapContent = {
     rows: [
       { name: "BLUSH", job: "Harvests", reached: 2 },
       { name: "SHEAR", job: "Deleafs", reached: 2 },
-      { name: "HOIST", job: "Lowers and rehangs", reached: 1 },
+      { name: "HOIST", job: "Lowers the plants", reached: 1 },
       { name: "SPINE", job: "The base", reached: 1 },
       { name: "RAVEN", job: "Scouts", reached: 0 },
     ],
