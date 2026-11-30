@@ -6,6 +6,8 @@ export { hero } from "./hero";
 export { what } from "./what";
 export { jobs } from "./jobs";
 export { learn } from "./learn";
+export { whyNow } from "./whynow";
+export { who } from "./who";
 export { heard } from "./heard";
 export { status } from "./status";
 export { roadmap } from "./roadmap";

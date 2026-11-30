@@ -211,6 +211,22 @@ export function Hero() {
             </a>
           ))}
         </p>
+
+        <a
+          href={hero.byline.href}
+          className="rise group mt-8 inline-flex max-w-[35rem] items-center gap-3 text-[0.875rem] text-muted transition-colors duration-200 hover:text-fg"
+          style={at(0.78)}
+        >
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={hero.byline.photo}
+            alt=""
+            width={40}
+            height={40}
+            className="size-10 shrink-0 rounded-full object-cover object-top ring-1 ring-[color:var(--line-strong)]"
+          />
+          <span className="text-pretty">{hero.byline.text}</span>
+        </a>
       </Container>
 
       <div aria-hidden="true" className="hero-cue">

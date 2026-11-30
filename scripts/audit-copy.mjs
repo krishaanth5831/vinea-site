@@ -13,6 +13,10 @@
  * Email addresses are cut out before any check: the contact address holds
  * digits, and an address is not a figure. Only text shaped like an address
  * is cut, so a digit anywhere else still fails.
+ *
+ * One date is allowed by name: the Antler cohort the founder joins, which
+ * he asked to be stated with its year (2026-11-30). Only that exact phrase
+ * is cut; any other date still fails.
  */
 import { readFileSync } from "node:fs";
 
@@ -35,6 +39,7 @@ function decode(text) {
 }
 
 const EMAIL = /[\w.+-]+@[\w-]+(?:\.[\w-]+)+/g;
+const ALLOWED_DATES = /\bMarch 2027\b/g;
 
 const VOID = new Set(["area", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"]);
 
@@ -94,7 +99,7 @@ function linesOf(raw) {
     .replace(/<[^>]+>/g, "\n");
 
   return [...decode(visible).split("\n"), ...spoken]
-    .map((line) => line.replace(EMAIL, "<email>").trim())
+    .map((line) => line.replace(EMAIL, "<email>").replace(ALLOWED_DATES, "<cohort>").trim())
     .filter(Boolean);
 }
 

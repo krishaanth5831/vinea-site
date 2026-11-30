@@ -20,4 +20,10 @@ export const hero: HeroContent = {
     { label: "Read the deck", href: "/deck" },
     { label: "Run your numbers", href: "/roi" },
   ],
+
+  byline: {
+    text: "Built full-time by Krishaanth Ramaraj, incoming in Antler's March 2027 cohort.",
+    href: "#who",
+    photo: "/founder/krishaanth.webp",
+  },
 };

@@ -102,7 +102,7 @@ export const what: WhatContent = {
       key: "lower",
       label: "Lower",
       name: "HOIST",
-      line: "A mast that reaches the crop wire and lets each plant down, so it keeps growing at working height.",
+      line: "A mast that reaches the crop wire and turns each plant's hook to let out twine, so the plant comes down to working height.",
       alt: "A concept render of the Vinea base on the heating pipes between two rows of tomato plants at night, with the lower module.",
     },
   ],

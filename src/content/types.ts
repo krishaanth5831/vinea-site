@@ -48,6 +48,8 @@ export type HeroContent = {
   /** A short lead-in, then the two pages that say where Vinea is going. */
   note: string;
   noteLinks: [NavLink, NavLink];
+  /** Who is building it, in one line under the calls to action, linked to the founder section. */
+  byline: { text: string; href: Href; photo: string };
 };
 
 /** One labelled part of the picture of the robot. */
@@ -144,8 +146,6 @@ export type StatusContent = {
   eyebrow: string;
   heading: string;
   lead: string;
-  /** Short facts about who is building it, shown as chips. */
-  facts: string[];
   columns: [
     { title: string; items: string[] },
     { title: string; items: string[] },
@@ -212,6 +212,27 @@ export type TalkContent = {
   heading: [string, string];
   lead: string;
   ctas: [Cta, Cta];
+  /** A quieter route for robot labs and research partners, under the buttons. */
+  partners: { text: string; href: Href };
+};
+
+/** Why this can be built now: two sentences between the hero and the robot. */
+export type WhyNowContent = {
+  id: string;
+  eyebrow: string;
+  lines: [string, string];
+};
+
+/** The founder: a photo, who he is, what he has done and where Vinea is going. */
+export type WhoContent = {
+  id: string;
+  eyebrow: string;
+  heading: string;
+  photo: { src: string; alt: string; width: number; height: number };
+  paragraphs: string[];
+  /** Short facts about the founder, shown as chips. */
+  facts: string[];
+  links: { label: string; href: `https://${string}` }[];
 };
 
 /* ---- pages beyond the home page -------------------------------------- */

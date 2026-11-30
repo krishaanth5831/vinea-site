@@ -3,7 +3,7 @@ import { Container } from "./Container";
 import { Reveal } from "./Reveal";
 import { SectionHead } from "./SectionHead";
 
-/** Where Vinea is today: who is building it, the grower side and the bench side. */
+/** Where Vinea is today: the grower side and the bench side. */
 export function Status() {
   return (
     <section id={status.id} aria-labelledby={`${status.id}-heading`} className="section">
@@ -14,13 +14,6 @@ export function Status() {
           heading={status.heading}
           lead={status.lead}
         />
-        <Reveal as="ul" stagger className="m-0 mt-8 flex list-none flex-wrap justify-center gap-2.5 p-0">
-          {status.facts.map((fact) => (
-            <li key={fact} className="chip">
-              {fact}
-            </li>
-          ))}
-        </Reveal>
         <Reveal stagger className="mt-14 grid gap-4 md:grid-cols-2">
           {status.columns.map((column) => (
             <article key={column.title} data-glow className="card p-6 sm:p-8">

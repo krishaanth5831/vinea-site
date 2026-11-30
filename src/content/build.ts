@@ -48,7 +48,7 @@ export const build: BuildContent = {
     modules: [
       { name: "BLUSH", job: "harvests trusses" },
       { name: "SHEAR", job: "cuts old leaves" },
-      { name: "HOIST", job: "lowers and rehangs" },
+      { name: "HOIST", job: "lowers the plants" },
       { name: "RAVEN", job: "scouts" },
     ],
     flywheel:
@@ -150,7 +150,7 @@ export const build: BuildContent = {
   me: {
     heading: "About me",
     paragraphs: [
-      "I have an electrical engineering background, and before Vinea I built drones at Degla AI, a YC-backed startup. Now I'm full-time on Vinea, in Antler's residency. Everything so far I did on my own: setting up the bench arm, the simulation, the ripeness model, the first learned skills, and the meetings with growers in their own greenhouses.",
+      "I have an electrical engineering background, and before Vinea I built drones at Degla AI, a YC-backed startup. Now I'm full-time on Vinea, and an incoming founder in Antler's March 2027 cohort. Everything so far I did on my own: setting up the bench arm, the simulation, the ripeness model, the first learned skills, and the meetings with growers in their own greenhouses.",
       "What I'm still bad at: turning a grower's interest into a signed commitment, and working on the hardest technical problems with nobody to argue with.",
     ],
   },

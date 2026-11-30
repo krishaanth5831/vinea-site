@@ -18,7 +18,8 @@
  * Every page is scanned. Digits are allowed only inside regions marked
  * `data-numbers` (the deck's slides and the ROI calculator); everywhere else
  * a single digit fails the page. Email addresses are cut out first: the
- * contact address holds digits, and it is an address, not a figure.
+ * contact address holds digits, and it is an address, not a figure. The
+ * Antler cohort date ("March 2027") is allowed by name, as in audit-copy.
  *
  *   npm run build && npm start &   # or any running server
  *   npm run check:responsive -- http://localhost:3000
@@ -89,6 +90,7 @@ async function scan(route, width, height, label, settleMs, reducedMotion = false
       .join(" ");
     const digits = `${body.innerText ?? ""} ${spoken}`
       .replace(/[\w.+-]+@[\w-]+(?:\.[\w-]+)+/g, " ")
+      .replace(/\bMarch 2027\b/g, " ")
       .match(/\d/g);
     return {
       reveals: revealed.length,
